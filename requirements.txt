@@ -1,0 +1,4 @@
+pyTelegramBotAPI
+scikit-learn
+numpy
+python-dotenv
